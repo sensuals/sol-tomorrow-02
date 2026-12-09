@@ -1,10 +1,16 @@
-"""Write one exact SOL/USD call for tomorrow: level, day, single catalyst."""
+"""One SOL/USD call for Friday Dec 11: the Alameda unlock vests locked, so headline shorts must cover."""
 
 import os
 from pathlib import Path
 
+# Locked candidate D3 (duel J5): 159 chars, one sentence, exact level + day
+# + single catalyst. The 637K Alameda unlock vests to auction buyers locked
+# until 2028, so no new spot supply lands Friday; shorts who sold the unlock
+# headline are forced buyers above the $63.27 high.
 TEXT = (
-    "SOL closes at $142.50 tomorrow, Friday December 11, as spot buyers step in."
+    "SOL rises to $64.90 tomorrow, Friday Dec 11, as Alameda's 637K unlock "
+    "vests to auction buyers locked until 2028, forcing headline shorts "
+    "to cover above $63.27."
 )
 
 
