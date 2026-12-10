@@ -3,13 +3,16 @@
 import os
 from pathlib import Path
 
-# Locked candidate M1 (R1-check decider): 135 chars, one sentence, exact
-# level + day + single catalyst. The FOMC printed a 4.6% median end-2027
-# dot (two hikes), so leveraged longs who chased the $63.27 high get
-# flushed into the $57.50s long-liquidation cluster; target $57.60.
+# Locked candidate M1F (R2-check decider J3 micro-fix): 150 chars, one
+# sentence, exact level + day + single catalyst. The FOMC printed a 4.6%
+# median end-2027 dot (two hikes); longs who chased the $63.27 high get
+# flushed through the fresh $59.31 low into the $57.50s long-liquidation
+# cluster; target $57.60. Micro-fix adds the $59.31 trigger level so the
+# target derives step by step (dot -> chase -> break -> cluster).
 TEXT = (
     "SOL closes Friday Dec 11 at $57.60 as the Fed's 4.6% end-2027 dot "
-    "flushes longs who chased $63.27 into the $57.50s liquidation cluster."
+    "flushes longs who chased $63.27 through $59.31 into the $57.50s "
+    "liquidation cluster."
 )
 
 
