@@ -1,16 +1,15 @@
-"""One SOL/USD call for Friday Dec 11: the Alameda unlock vests locked, so headline shorts must cover."""
+"""One SOL/USD call for Friday Dec 11: the Fed's 4.6% end-2027 dot flushes leveraged longs into liquidations."""
 
 import os
 from pathlib import Path
 
-# Locked candidate D3 (duel J5): 159 chars, one sentence, exact level + day
-# + single catalyst. The 637K Alameda unlock vests to auction buyers locked
-# until 2028, so no new spot supply lands Friday; shorts who sold the unlock
-# headline are forced buyers above the $63.27 high.
+# Locked candidate M1 (R1-check decider): 135 chars, one sentence, exact
+# level + day + single catalyst. The FOMC printed a 4.6% median end-2027
+# dot (two hikes), so leveraged longs who chased the $63.27 high get
+# flushed into the $57.50s long-liquidation cluster; target $57.60.
 TEXT = (
-    "SOL rises to $64.90 tomorrow, Friday Dec 11, as Alameda's 637K unlock "
-    "vests to auction buyers locked until 2028, forcing headline shorts "
-    "to cover above $63.27."
+    "SOL closes Friday Dec 11 at $57.60 as the Fed's 4.6% end-2027 dot "
+    "flushes longs who chased $63.27 into the $57.50s liquidation cluster."
 )
 
 
